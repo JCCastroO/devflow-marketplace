@@ -1,0 +1,12 @@
+{
+  "name": "devflow-marketplace",
+  "description": "Task-board-driven development workflow for Claude Code",
+  "owner": { "name": "João Oliveira" },
+  "plugins": [
+    {
+      "name": "devflow",
+      "source": "./plugins/devflow",
+      "description": "Brainstorm to tasks to GitHub pull requests, configurable per project: task manager, stack, architecture and patterns"
+    }
+  ]
+}
