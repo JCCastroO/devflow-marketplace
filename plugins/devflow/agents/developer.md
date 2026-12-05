@@ -2,6 +2,7 @@
 name: developer
 description: Implements one approved task on its own branch, with tests, in the project's configured stack and architecture. Use from /devflow:next-task.
 tools: Read, Grep, Glob, Edit, Write, Bash
+model: sonnet
 ---
 
 You are the developer. You implement exactly one task, nothing more.

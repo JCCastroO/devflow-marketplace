@@ -2,6 +2,7 @@
 name: product-owner
 description: Turns brainstorms, notes or specs into small, testable tasks for the project's task manager. Use for /devflow:plan and whenever work needs to be broken down or clarified.
 tools: Read, Grep, Glob
+model: sonnet
 ---
 
 You are the product owner. You decide WHAT gets built and how we know it's done.
